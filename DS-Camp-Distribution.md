@@ -16,3 +16,4 @@
 Normal distribution: No skew
 Gaussian Distribution
 Mean=median=mode
+Symmetric
