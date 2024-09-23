@@ -17,3 +17,7 @@ Normal distribution: No skew
 Gaussian Distribution
 Mean=median=mode
 Symmetric
+
+
+Larger Standard deviation: fatter tail
+Smaller SD: thinner tail
