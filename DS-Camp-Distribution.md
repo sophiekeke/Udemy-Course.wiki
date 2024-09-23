@@ -21,3 +21,6 @@ Symmetric
 
 Larger Standard deviation: fatter tail
 Smaller SD: thinner tail
+
+
+Imagine we have a variable X, which follows a Normal Distribution with a mean of 4 and a variance of 9. We want to standardize Z, so what formula do we use for the transformation? Z= (x-4)/3 
